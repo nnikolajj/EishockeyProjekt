@@ -1,0 +1,14 @@
+# Installation (im Notebook-Kernel): %pip install -r requirements.txt
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+folium
+ipywidgets
+ipykernel
+python-dotenv
+psycopg[binary]
+# nur fuer scrape_nl_results.py
+playwright
